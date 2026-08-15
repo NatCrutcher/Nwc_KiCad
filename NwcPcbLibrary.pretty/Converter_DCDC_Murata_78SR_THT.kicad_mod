@@ -1,0 +1,188 @@
+(footprint "Converter_DCDC_Murata_78SR_THT"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "DCDC-Converter, RECOM, RECOM_R-78B-2.0, SIP-3, pitch 2.54mm")
+	(tags "dc-dc recom buck sip-3 pitch 2.54mm")
+	(property "Reference" "REF**"
+		(at -0.6 -6.1 0)
+		(layer "F.SilkS")
+		(uuid "92807e9f-28c3-46ae-8584-53336608e2f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Converter_DCDC_Murata_78SR_THT"
+		(at 3 6.4 0)
+		(layer "F.Fab")
+		(uuid "ab90b2e1-685f-4479-8c56-385c01af8d7c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "75b38aa8-9d68-43d0-8b8a-965806845266")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8c407f4b-f9f2-4e6c-b23c-53f03b382fb0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.7 -5.3)
+		(end 7.8 -5.3)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cd0e8e45-ee60-4e12-9dc5-cdad406e3f18")
+	)
+	(fp_line
+		(start -2.7 3.3)
+		(end -2.7 -5.3)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e00f611e-39a2-4ad8-a425-d2dcc602725d")
+	)
+	(fp_line
+		(start 7.8 -5.3)
+		(end 7.8 3.3)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4df680dd-eadc-4061-9ea5-9a428187dd91")
+	)
+	(fp_line
+		(start 7.8 3.3)
+		(end -2.7 3.3)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c19c2030-55ac-4db2-966c-3054cbb6a183")
+	)
+	(fp_rect
+		(start -2.725 -5.325)
+		(end 7.825 3.325)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "679a6d84-62b9-4efc-baf6-86f4712ebef3")
+	)
+	(fp_rect
+		(start -2.7 -5.3)
+		(end 7.8 3.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a21193ca-6ae0-496b-a2a9-a83fdf27bbd7")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.54 2.25 0)
+		(layer "F.Fab")
+		(uuid "4b85a6c0-5267-4c60-92e5-a5bb3bfea792")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.7 2.5)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9a52ab3c-b68f-428e-9bcf-da1ff639cd10")
+	)
+	(pad "2" thru_hole oval
+		(at 2.54 0)
+		(size 1.7 2.5)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "28e6a8fa-43d7-46c3-bbff-ced3ebf2ec73")
+	)
+	(pad "3" thru_hole oval
+		(at 5.08 0)
+		(size 1.7 2.5)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bd96c649-6b20-4519-bec7-f55533b937e2")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Converter_DCDC.3dshapes/Converter_DCDC_RECOM_R-78B-2.0_THT.step"
+		(hide yes)
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "C:/Users/nat/OneDrive/Dev2/KiCad/NwcPcbLibrary.pretty/OKI-78SR_1.5-W36-C--3DModel-STEP-56544.STEP"
+		(offset
+			(xyz 2.54 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+	(model "C:/Users/nat/OneDrive/Dev2/KiCad/NwcPcbLibrary.pretty/OKI-78SR_MUR.step"
+		(hide yes)
+		(offset
+			(xyz 0 1 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

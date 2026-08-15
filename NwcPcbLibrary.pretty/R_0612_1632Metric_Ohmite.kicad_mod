@@ -1,0 +1,205 @@
+(footprint "R_0612_1632Metric_Ohmite"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Resistor SMD 0612 (1632 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20019/rcwe.pdf), generated with kicad-footprint-generator")
+	(tags "resistor")
+	(property "Reference" "REF**"
+		(at 0 -2.65 0)
+		(layer "F.SilkS")
+		(uuid "39170fcd-c36b-49f1-b6a1-5b4c5e691a8d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R_0612_1632Metric_Ohmite"
+		(at 0 2.65 0)
+		(layer "F.Fab")
+		(uuid "a2d87101-1e05-449e-8cd7-7b64fdc9c9f6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5e4b83b4-e35d-4396-b49e-af4e7babc9d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b342fb98-8295-4bad-885f-0fb47c3e59ed")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.182983 -1.8)
+		(end 0.182983 -1.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7acb3d85-f7c6-432d-aa0f-204fe61758a9")
+	)
+	(fp_line
+		(start -0.182983 1.8)
+		(end 0.182983 1.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c3b61404-7290-4a4b-993e-eadccd7772f9")
+	)
+	(fp_line
+		(start -1.6 -1.95)
+		(end 1.6 -1.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6e52cbbe-7e8c-410e-8ef8-ea4dcb03a528")
+	)
+	(fp_line
+		(start -1.6 1.95)
+		(end -1.6 -1.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "dcad41d0-107a-43ff-8121-2048159976f9")
+	)
+	(fp_line
+		(start 1.6 -1.95)
+		(end 1.6 1.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "82e268ac-37aa-4a98-8571-98468fdb1caa")
+	)
+	(fp_line
+		(start 1.6 1.95)
+		(end -1.6 1.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "836b03e8-9c9a-421c-8f16-4d266f42d834")
+	)
+	(fp_line
+		(start -0.8 -1.6)
+		(end 0.8 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "22fee4db-5455-49f1-8c78-a1797c7e1b24")
+	)
+	(fp_line
+		(start -0.8 1.6)
+		(end -0.8 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f6807ac6-8698-4f00-8946-4857db7f995e")
+	)
+	(fp_line
+		(start 0.8 -1.6)
+		(end 0.8 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "44db2654-a958-4379-82c9-9fcecc6f8eb4")
+	)
+	(fp_line
+		(start 0.8 1.6)
+		(end -0.8 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "287dea54-c206-4411-8a6f-dee64093b5c7")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "093e5e0c-1a54-4ded-ac28-1d093bf5d21c")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(fp_text user "${NccId}"
+		(at 0 0 90)
+		(unlocked yes)
+		(layer "User.2")
+		(uuid "e7da09cf-6ac8-44ad-88bf-51ad72a34452")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.9 0)
+		(size 1.2 3.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "e2099a00-e320-4c6e-b263-4300cdd5f613")
+	)
+	(pad "2" smd roundrect
+		(at 0.9 0)
+		(size 1.2 3.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "5224cb2f-5fb4-43ae-b3cf-7c8b590b3b7e")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0612_1632Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

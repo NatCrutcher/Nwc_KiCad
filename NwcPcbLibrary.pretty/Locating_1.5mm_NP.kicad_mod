@@ -1,0 +1,98 @@
+(footprint "Locating_1.5mm_NP"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Locating Hole 1.5mm non-plated")
+	(tags "locating hole 1.5mm")
+	(property "Reference" "REF**"
+		(at 0 -3.5 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "18377b48-18a6-4c82-bddc-f0ab4307aae6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Locating_1.5mm_NP"
+		(at 0 3.5 0)
+		(layer "F.Fab")
+		(uuid "04526663-3696-475c-8225-7aad0da0343e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c720c23c-99e3-4398-aed8-707a0b3e5002")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "73c019bf-960e-433e-9424-c498f82ac55b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 0.65 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "7c742af6-2925-45e6-b0c8-96e56171129e")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.85 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8aaa3b77-8063-415c-9950-6ff70c957ee9")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 4.6 -2.4 0)
+		(layer "F.Fab")
+		(uuid "c2720a5b-f5fb-4adf-86a8-cc8eb85654ee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 1 1)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "972c41bf-3e24-4767-a8bf-85908d166a70")
+	)
+	(embedded_fonts no)
+)

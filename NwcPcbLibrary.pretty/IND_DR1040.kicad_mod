@@ -1,0 +1,350 @@
+(footprint "IND_DR1040"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Eaton power inductor")
+	(property "Reference" "REF**"
+		(at -2.1 -6.3 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "416a3dbb-1cfa-44ef-840a-19248634e146")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DR1040"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b22400f4-8d8c-46d2-b5a5-db0b3abce625")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a9cbf99-f7a0-4064-ac4c-be00cc6b2216")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Eaton power inductor"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "603c414a-b8d8-4c56-9f8e-754d4a12ea62")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.4 3.1)
+		(end -5.4 -4.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "655a9a9e-9e3b-4108-968d-3a06692c9439")
+	)
+	(fp_line
+		(start -4.1 -5.5)
+		(end -5.4 -4.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "53146d51-0019-4f77-9746-58ab7723e2ba")
+	)
+	(fp_line
+		(start -4.1 -5.5)
+		(end -1.9 -5.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5e4e5859-75d2-412b-bd4b-806d4192b349")
+	)
+	(fp_line
+		(start -3 5.5)
+		(end -5.4 3.1)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5352a941-d680-42c2-a01e-d9dd2622b02c")
+	)
+	(fp_line
+		(start -3 5.5)
+		(end -1.9 5.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "136ca4eb-66aa-4a95-a2e8-c4fc713b2d1a")
+	)
+	(fp_line
+		(start 3 -5.5)
+		(end 2 -5.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1a7b2382-c619-4647-866f-9fc4e8115235")
+	)
+	(fp_line
+		(start 3 -5.5)
+		(end 5.4 -3.1)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a1c20002-82f9-4c4d-a09d-1882d764cf60")
+	)
+	(fp_line
+		(start 5.4 -3.1)
+		(end 5.4 5.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "65e4e378-5c41-4b38-b8e9-240ab91b990f")
+	)
+	(fp_line
+		(start 5.4 5.5)
+		(end 2 5.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "41dd6b66-2e32-4fb5-9a86-b70bda2d96cc")
+	)
+	(fp_line
+		(start -5.5 -4.3)
+		(end -5.5 3.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "d2023e4a-c12d-4a27-923f-826bce7b51a7")
+	)
+	(fp_line
+		(start -5.5 3.2)
+		(end -3.1 5.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "2864e241-61a5-407e-acea-f808c1bf69a3")
+	)
+	(fp_line
+		(start -4.2 -5.6)
+		(end -5.5 -4.3)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "36cea3c4-86bc-4fcf-96ff-49fb6c745f62")
+	)
+	(fp_line
+		(start -3.1 5.6)
+		(end -1.75 5.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "7a6ba3a6-c378-4b69-bf71-7a58f73f37d6")
+	)
+	(fp_line
+		(start -1.75 -6.4)
+		(end -1.75 -5.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "7324d2ee-aff5-461f-9a65-1c2d36c175d5")
+	)
+	(fp_line
+		(start -1.75 -5.6)
+		(end -4.2 -5.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "94d88c3b-9c7e-4407-be84-0019cb0641dd")
+	)
+	(fp_line
+		(start -1.75 5.6)
+		(end -1.75 6.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "3916a6d6-09a8-4a9c-a32b-0d2ceb0db7b5")
+	)
+	(fp_line
+		(start -1.75 6.4)
+		(end 1.75 6.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "2ca35d5f-3c04-4530-9eb8-0cb0de6d035c")
+	)
+	(fp_line
+		(start 1.75 -6.4)
+		(end -1.75 -6.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "b6fec8c0-c8f7-4e88-b6bc-1ecf3d528593")
+	)
+	(fp_line
+		(start 1.75 -5.6)
+		(end 1.75 -6.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "1c533c78-5a10-4deb-9029-79962c855974")
+	)
+	(fp_line
+		(start 1.75 5.6)
+		(end 5.5 5.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "b7f2a07b-991a-4546-a0f9-3237b3356734")
+	)
+	(fp_line
+		(start 1.75 6.4)
+		(end 1.75 5.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "06b948cf-430c-4bd9-a9ed-01d95b8395f2")
+	)
+	(fp_line
+		(start 3.1 -5.6)
+		(end 1.75 -5.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "489ebc16-8522-4d4f-8244-d2100d529476")
+	)
+	(fp_line
+		(start 5.5 -3.2)
+		(end 3.1 -5.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "ade8e3c9-3963-4383-a7b8-d367041e225f")
+	)
+	(fp_line
+		(start 5.5 5.6)
+		(end 5.5 -3.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "ef401fdf-77d7-4a3f-a9ad-7de23455c1a8")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ec1d5337-669a-4680-86b8-f42379f2b02e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${NccId}"
+		(at 0 0.5 0)
+		(unlocked yes)
+		(layer "User.2")
+		(uuid "6fee16a7-87a3-42dd-8e52-bff5665a5ea3")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify bottom)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 0 -4.95)
+		(size 3.2 2.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "0b9d521e-8900-4be5-b726-4c0e5bf97030")
+	)
+	(pad "2" smd roundrect
+		(at 0 4.95)
+		(size 3.2 2.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "f1fa5828-936c-4e8e-8adc-45976c42683b")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/nat/OneDrive/Dev2/KiCad/NwcPcbLibrary.pretty/DR1040-7R0-R.stp"
+		(offset
+			(xyz 0 0 4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

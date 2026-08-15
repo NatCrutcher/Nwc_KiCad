@@ -1,0 +1,158 @@
+(footprint "PinHeader_1x4_P2.54mm_SMT_2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Straight pin header, 1x4, 2.54mm pitch, single row")
+	(tags "Pin header SMT 1x4 2.54mm single row")
+	(property "Reference" "REF**"
+		(at 0 -2.6 0)
+		(layer "F.SilkS")
+		(uuid "c10ad106-99ff-4d71-8b69-8d03b2b76785")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PinHeader_1x4_P2.54mm_SMT_2"
+		(at -0.6 10.6 0)
+		(layer "F.Fab")
+		(uuid "0f9c47e7-fe3a-497e-8dfe-31d208cef94b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "08b529df-850b-4691-9503-c67bd9ad3235")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4945bba4-bb64-4e51-aed0-1b2ed9d71305")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -4.1 -1.25)
+		(end 1.9 8.9)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "b20e5fea-6bc6-4034-9453-715f280e2a0a")
+	)
+	(fp_rect
+		(start -4.1 -1.25)
+		(end 1.9 8.9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "335412cc-bcdf-4b1b-b0ab-5c1ec96a425b")
+	)
+	(fp_line
+		(start -1.65 -1.25)
+		(end -1.65 8.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "889a812e-1fbd-4805-bd17-195095110d16")
+	)
+	(fp_rect
+		(start -4.1 -1.25)
+		(end 1.9 8.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ec705e4a-4c3e-4863-a94d-06c0f869cc4d")
+	)
+	(fp_text user "${NccId}"
+		(at -0.9 3.85 0)
+		(unlocked yes)
+		(layer "User.2")
+		(uuid "ef30b64e-c212-4ac1-902d-4dfdeb64e31a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 3.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(solder_paste_margin -1)
+		(uuid "0160335d-a969-4667-8312-e63bb0ba0f68")
+	)
+	(pad "2" smd roundrect
+		(at 0 2.54)
+		(size 3.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(solder_paste_margin -1)
+		(thermal_bridge_angle 45)
+		(uuid "55219814-6f27-4201-a32f-6e4b51325acf")
+	)
+	(pad "3" smd roundrect
+		(at 0 5.08)
+		(size 3.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(solder_paste_margin -1)
+		(thermal_bridge_angle 45)
+		(uuid "2ca6e66b-7997-4fd5-9fd9-64413810c8ec")
+	)
+	(pad "4" smd roundrect
+		(at 0 7.62)
+		(size 3.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(solder_paste_margin -1)
+		(thermal_bridge_angle 45)
+		(uuid "489a11c4-16c7-48ea-8685-f9db40585066")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/nat/OneDrive/Dev2/KiCad/NwcPcbLibrary.pretty/PH1RA-04-UA.STEP"
+		(offset
+			(xyz -2.7 0 0.32)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -90)
+		)
+	)
+)

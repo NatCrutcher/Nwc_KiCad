@@ -1,0 +1,204 @@
+(footprint "ECW-FD2W105J"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "CAP FILM 1UF 5% 450VDC RADIAL ECW-FD2W105J")
+	(property "Reference" "REF**"
+		(at -5.825 -4.985 0)
+		(layer "F.SilkS")
+		(uuid "2a53020b-74b8-4961-b97a-8fb7896be060")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ECW-FD2W105J"
+		(at 7.51 4.985 0)
+		(layer "F.Fab")
+		(uuid "e4f20f5f-701a-4684-a4f6-f466acf28c15")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa787591-53b8-4a05-b967-74817a2a5ce6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5814e1be-1b08-4e87-9ad8-f4cceae85f52")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -8.75 -3.9)
+		(end -8.75 3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "33bbbe77-4a29-4031-b819-c3c0f03c6bd6")
+	)
+	(fp_line
+		(start -8.75 -3.9)
+		(end 8.75 -3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cd4ed984-1395-4cba-a3dc-89a8f0f1d5ed")
+	)
+	(fp_line
+		(start -8.75 3.9)
+		(end 8.75 3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "85e363e3-13b2-47a9-a440-d38d5295db33")
+	)
+	(fp_line
+		(start 8.75 -3.9)
+		(end 8.75 3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d5136138-fb7f-446d-bece-f59c251ae040")
+	)
+	(fp_line
+		(start -9 -4.15)
+		(end -9 4.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a4b9b45d-92f6-45b8-8cb4-94583b72f7be")
+	)
+	(fp_line
+		(start -9 -4.15)
+		(end 9 -4.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "064cd9cf-9bf4-45d6-9ebe-a894124841a0")
+	)
+	(fp_line
+		(start 9 -4.15)
+		(end 9 4.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9ac8199f-bd75-4698-93fb-80f44d02a101")
+	)
+	(fp_line
+		(start 9 4.15)
+		(end -9 4.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f0dbe42a-edee-4429-bd94-9533c1ca4084")
+	)
+	(fp_line
+		(start -8.75 -3.9)
+		(end -8.75 3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "57ed0543-3e81-478d-b9fd-29089be43703")
+	)
+	(fp_line
+		(start -8.75 -3.9)
+		(end 8.75 -3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "39074624-e910-4628-9770-c5d1ed499f92")
+	)
+	(fp_line
+		(start 8.75 -3.9)
+		(end 8.75 3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fdfcf63d-5583-493f-af1f-b87d08a6395c")
+	)
+	(fp_line
+		(start 8.75 3.9)
+		(end -8.75 3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d1363663-da14-463f-b7e7-b1a524e62784")
+	)
+	(pad "1" thru_hole circle
+		(at -7.5 0)
+		(size 1.6 1.6)
+		(drill 1.05)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "e1a54852-72e0-4a1b-a6a4-5972384bea26")
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 0)
+		(size 1.6 1.6)
+		(drill 1.05)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "7629a247-df36-421e-aa91-9226e68d1b4c")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/nat/OneDrive/Dev2/KiCad/NwcPcbLibrary.pretty/ECWFD2W105J.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

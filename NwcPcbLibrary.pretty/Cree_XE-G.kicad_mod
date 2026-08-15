@@ -1,0 +1,238 @@
+(footprint "Cree_XE-G"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.1 -2.4 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d7b58e2f-7fe6-4c7d-8cb0-24b4734b19ea")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+				(bold yes)
+			)
+		)
+	)
+	(property "Value" "Cree_XE-G"
+		(at 0 2.25 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b579f574-a8b2-4ad3-a83d-00a928c8abad")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e11a284-df88-4f24-8daa-9c6762d2ec28")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "431ff95e-e588-4cc1-bbff-d17ae9c2a575")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.825 -1.25)
+		(end -0.825 0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "49dc6551-cdc9-4603-9c3d-918d8a949d89")
+	)
+	(fp_line
+		(start -0.825 0.85)
+		(end 0.825 0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "96cc94a8-d3cd-4d48-b954-6003b425781d")
+	)
+	(fp_line
+		(start 0.825 -1.25)
+		(end -0.825 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c2ce72a4-8936-479a-9e45-2b6fc33be320")
+	)
+	(fp_line
+		(start 0.825 0.85)
+		(end 0.825 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4ed92157-b55f-48ca-96df-b1789c35db3a")
+	)
+	(fp_line
+		(start -0.85 -1.275)
+		(end 0.85 -1.275)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "603d48e7-6ef1-4436-bb14-51351fa84189")
+	)
+	(fp_line
+		(start -0.85 0.875)
+		(end -0.85 -1.275)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "f4193e3d-6f70-4423-a237-19ad34e44557")
+	)
+	(fp_line
+		(start 0.85 -1.275)
+		(end 0.85 0.875)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "32f11da6-dc57-4dee-89d7-702b9fb25aea")
+	)
+	(fp_line
+		(start 0.85 0.875)
+		(end -0.85 0.875)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "a27c2f04-124a-4622-b8a6-aebb93f5d12a")
+	)
+	(fp_line
+		(start -0.8 -1.225)
+		(end -0.8 0.825)
+		(stroke
+			(width 0.06)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "7e3fc70c-333b-4dc1-896b-17ceeadbb55c")
+	)
+	(fp_line
+		(start -0.8 0.825)
+		(end 0.8 0.825)
+		(stroke
+			(width 0.06)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "be1c7f27-dbea-443f-a587-83331bb9304a")
+	)
+	(fp_line
+		(start 0.8 -1.225)
+		(end -0.8 -1.225)
+		(stroke
+			(width 0.06)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "305eb437-3caa-4222-96fa-8440c3e3f511")
+	)
+	(fp_line
+		(start 0.8 0.825)
+		(end 0.8 -1.225)
+		(stroke
+			(width 0.06)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "63a5cd33-e48e-42c0-8792-02995eed09d9")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.1 -2.65 0)
+		(layer "F.Fab")
+		(uuid "bf3438e7-aa4f-4a45-b3eb-57b4d1bb77e8")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(fp_text user "${NccId}"
+		(at 0 -0.2 90)
+		(unlocked yes)
+		(layer "User.2")
+		(uuid "30877747-16c9-4766-abe1-50832782942d")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "A" smd roundrect
+		(at -0.425 -0.955)
+		(size 0.56 0.33)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(solder_paste_margin -0.05)
+		(uuid "cb9befa9-0b2a-4f2c-807b-9e09d83b7f93")
+	)
+	(pad "K" smd roundrect
+		(at 0.425 -0.955)
+		(size 0.56 0.33)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(solder_paste_margin -0.05)
+		(uuid "5c7c0d86-0486-4a02-8069-590ee1a8538f")
+	)
+	(pad "TP" smd roundrect
+		(at 0 0.095)
+		(size 1.41 1.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.03937007874)
+		(solder_paste_margin -0.05)
+		(uuid "85a18211-c54d-4a7c-8630-43c4d801236d")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/nat/OneDrive/Dev2/KiCad/NwcPcbLibrary.pretty/XLamp XE-G.STEP"
+		(offset
+			(xyz 0 0 1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -180)
+		)
+	)
+)
