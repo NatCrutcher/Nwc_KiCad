@@ -1,0 +1,264 @@
+(footprint "Oscillator_SMD_ASDLJ"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Miniature Crystal Clock Oscillator ASDLJ 2.5x2.0")
+	(tags "Miniature Crystal Clock Oscillator")
+	(property "Reference" "REF**"
+		(at 0.1 -1.93 0)
+		(layer "F.SilkS")
+		(uuid "b730b2b9-b78b-4326-a076-9a57b2862c57")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Oscillator_SMD_ASDLJ"
+		(at 1.005 1.78 0)
+		(layer "F.Fab")
+		(uuid "04852492-0cad-4aa7-b26e-3abf60797345")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d457606a-f10c-42e2-a0a6-c8faacf8c495")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "64896449-00ea-4b02-ae8d-12a1e2788572")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.36 0.16)
+		(end -1.36 -0.17)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ea3e42b2-5350-4f7b-9493-f75a6633c576")
+	)
+	(fp_line
+		(start 0.32 -1.11)
+		(end -0.32 -1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ec72e13-114e-4b7a-82da-44cae1a34262")
+	)
+	(fp_line
+		(start 0.32 1.11)
+		(end -0.32 1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "107fc45c-7c50-4a4d-a3e7-f6205d0909b7")
+	)
+	(fp_line
+		(start 1.36 0.17)
+		(end 1.36 -0.17)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "843d527a-4182-45a8-b13e-b97cd1620839")
+	)
+	(fp_line
+		(start -1.63 -1.38)
+		(end 1.63 -1.38)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bd01f563-dd32-427f-9d44-4f4a730ba669")
+	)
+	(fp_line
+		(start -1.63 1.38)
+		(end -1.63 -1.38)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "186f10bb-c798-479b-bad0-c4152a0355ab")
+	)
+	(fp_line
+		(start -1.63 1.38)
+		(end 1.63 1.38)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c92ac7e5-d1fb-4c0a-bfb1-a86311eaba07")
+	)
+	(fp_line
+		(start 1.63 1.38)
+		(end 1.63 -1.38)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "645c58ba-06f1-4639-9abf-ef3b452c60bb")
+	)
+	(fp_line
+		(start -1.25 -1)
+		(end 1.25 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e9b3a7fb-2681-48b4-ac3d-a8fe11310475")
+	)
+	(fp_line
+		(start -1.25 0.5)
+		(end -1.25 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d4fc77d6-fb53-469b-a833-efc8b07767ee")
+	)
+	(fp_line
+		(start -0.75 1)
+		(end -1.25 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "575d22a2-991c-4f81-ac32-1fca4530139d")
+	)
+	(fp_line
+		(start -0.75 1)
+		(end 1.25 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c5f6e01f-b826-4ba3-99cb-06a9f196b73a")
+	)
+	(fp_line
+		(start 1.25 1)
+		(end 1.25 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d4dc57ba-4f10-47ae-9890-454e2a4e4d4d")
+	)
+	(fp_text user "."
+		(at -1.825 1.44 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f31e0a48-38d5-4ec5-8c6d-685d61153937")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.095 -1.005 180)
+		(layer "F.Fab")
+		(uuid "1f9cc50a-4e6d-4461-bc86-f86ff58acdae")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(fp_text user "${NccId}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "User.2")
+		(uuid "919077f7-c1c8-4165-bd2a-cb5b63ca7c9c")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.925 0.725 90)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "a632006e-dfb0-414b-9ccc-09b7db08779e")
+	)
+	(pad "2" smd roundrect
+		(at 0.925 0.725 90)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "28145e10-5277-45b8-923a-d11f9e5c4f09")
+	)
+	(pad "3" smd roundrect
+		(at 0.925 -0.725 90)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "56891767-ac26-4474-a9ac-896125848841")
+	)
+	(pad "4" smd roundrect
+		(at -0.925 -0.725 90)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "b73851d1-d33c-44ae-9067-fa36ad6c245e")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/nat/OneDrive/Dev2/KiCad/NwcPcbLibrary.pretty/ECS-2520MV-080-CN-TR.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
