@@ -1,0 +1,204 @@
+(footprint "Wurth_WE-PPTI-EP7HV"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Push-Pull Transformers, body 11.46x13.55x11.94mm, https://www.we-online.com/en/components/products/WE-PPTI#/articles/WE-PPTI-EP7-HV")
+	(tags "SMT")
+	(property "Reference" "REF**"
+		(at 0 -8.025 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c0dcea08-f303-41ed-811c-d29eafb087d7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Wurth_WE-PPTI-EP7HV"
+		(at 0 8.025 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "56c1cd28-7a3a-407a-886e-9533712411e8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3f60e0c4-163d-4433-96fb-dc6696d8372c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fcd4aa82-fa89-47fa-8f6d-c8c11eb11ad1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.165 -7.11)
+		(end -3.335 -7.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "152daa02-2a6b-4966-83a2-98990b4a391c")
+	)
+	(fp_rect
+		(start -5.84 -6.885)
+		(end 5.84 6.885)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "4cc82a9d-a66b-41cc-b099-c1dc51bd5019")
+	)
+	(fp_rect
+		(start -5.98 -7.025)
+		(end 5.98 7.025)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d10c95d2-d465-4948-b695-b68b202e99c3")
+	)
+	(fp_line
+		(start -4.165 -6.775)
+		(end -3.75 -6.277)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b67f131f-afa8-4f5c-bfd8-0a65616e0601")
+	)
+	(fp_line
+		(start -3.335 -6.775)
+		(end -3.75 -6.277)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e31e9d69-a966-4872-89ad-5e271e9bd041")
+	)
+	(fp_rect
+		(start -5.73 -6.775)
+		(end 5.73 6.775)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "dc9c83ff-0863-4197-8d08-62ffaaeb56fd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3930cf0e-4923-4101-915b-d70dd2afe03e")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(fp_text user "${NccId}"
+		(at 0 -1.55 0)
+		(unlocked yes)
+		(layer "User.2")
+		(uuid "1b564bf6-b743-4bf2-99ad-d36d6a6a49b1")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3.75 -5.54)
+		(size 0.83 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "371ea6dc-15f0-49c2-bfcc-48c1244c83ab")
+	)
+	(pad "2" smd rect
+		(at -1.25 -5.54)
+		(size 0.83 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2c954d9e-5b26-4057-8dbb-938488f48530")
+	)
+	(pad "3" smd rect
+		(at 1.25 -5.54)
+		(size 0.83 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7bee6596-7899-4215-9adb-3cc438de8183")
+	)
+	(pad "4" smd rect
+		(at 3.75 -5.54)
+		(size 0.83 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ec2dd500-eaa8-4998-8861-d54a0f688311")
+	)
+	(pad "5" smd rect
+		(at 3.75 5.54)
+		(size 0.83 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "50fd602c-e7b6-48c1-b7ab-32d20304ac9b")
+	)
+	(pad "6" smd rect
+		(at 1.25 5.54)
+		(size 0.83 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f6c8c4e1-fdaf-40da-b802-5d98ee939142")
+	)
+	(pad "7" smd rect
+		(at -1.25 5.54)
+		(size 0.83 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a9233e30-eb02-490a-821c-aa32ea767256")
+	)
+	(pad "8" smd rect
+		(at -3.75 5.54)
+		(size 0.83 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0de99066-2d9a-4bea-af0c-d743d3701649")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/nat/OneDrive/Dev2/KiCad/NwcPcbLibrary.pretty/Wurth_WE-PPTI-EP7HV.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

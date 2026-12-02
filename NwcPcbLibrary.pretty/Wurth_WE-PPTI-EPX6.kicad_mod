@@ -1,0 +1,253 @@
+(footprint "Wurth_WE-PPTI-EPX6"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Push-Pull Transformers, body 8.26x8.6x9.65mm, https://www.we-online.com/en/components/products/WE-PPTI#/articles/WE-PPTI-EPX6")
+	(tags "SMT")
+	(property "Reference" "REF**"
+		(at 0 -5.65 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9c9c8410-e99a-4c3c-ba23-bf995b987b77")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "T_Wurth_WE-PPTI-EPX6"
+		(at 0 5.65 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1671d102-81d2-4137-9bfe-d9c3b512c5c5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "579176a8-9289-45a3-8784-4e33d2387b55")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "66fec47f-b735-4814-8ac7-bc86027fe5ee")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.24 -4.41)
+		(end -3.615 -4.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7e83d9fd-2847-4b6a-b480-3281a079c749")
+	)
+	(fp_line
+		(start -4.24 4.41)
+		(end -4.24 -4.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e81099d5-5490-4da3-94ed-b68e349f9e3e")
+	)
+	(fp_line
+		(start -4.24 4.41)
+		(end -3.615 4.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a4ba55b3-be0b-4553-8704-882de108aea2")
+	)
+	(fp_line
+		(start -3.355 -4.735)
+		(end -2.345 -4.735)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2fa8c752-46ea-42c9-885d-16d7799ec217")
+	)
+	(fp_line
+		(start 4.24 -4.41)
+		(end 3.615 -4.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b3c3bb7f-c47e-4cb5-b478-2b02526b5595")
+	)
+	(fp_line
+		(start 4.24 -4.41)
+		(end 4.24 4.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8707b1a5-d216-4db9-a904-9053752d743c")
+	)
+	(fp_line
+		(start 4.24 4.41)
+		(end 3.615 4.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a9eb5bef-04ad-4c72-87d8-854ea53d00b7")
+	)
+	(fp_rect
+		(start -4.38 -4.65)
+		(end 4.38 4.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b6bae84b-ba64-4f20-92ad-410b5a5bd7a0")
+	)
+	(fp_line
+		(start -3.355 -4.3)
+		(end -2.85 -3.694)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b360a99a-e30f-4d5a-a11c-f17f5bf89ecc")
+	)
+	(fp_line
+		(start -2.345 -4.3)
+		(end -2.85 -3.694)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0f336d1a-f9b1-4bb2-b529-0154c975945b")
+	)
+	(fp_rect
+		(start -4.13 -4.3)
+		(end 4.13 4.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b049a5b4-b9a3-4a2d-87df-cde2fb0c56c8")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "00a60c85-dca3-4220-8193-9829773ec8e5")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(fp_text user "${NccId}"
+		(at 0 -1.05 0)
+		(unlocked yes)
+		(layer "User.2")
+		(uuid "419f1aed-ea76-4751-9dd4-84f9cf292c69")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.85 -3.2)
+		(size 1.01 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ff12d18b-b049-4a84-9830-0ad60b110e0b")
+	)
+	(pad "2" smd rect
+		(at -0.95 -3.2)
+		(size 1.01 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0b437b87-6d17-44ce-8475-b6d832f1b9bb")
+	)
+	(pad "3" smd rect
+		(at 0.95 -3.2)
+		(size 1.01 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "60f35a72-593f-42f2-95a9-a553b1b4f00f")
+	)
+	(pad "4" smd rect
+		(at 2.85 -3.2)
+		(size 1.01 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "81c734a7-a50d-4bca-a12c-229af7e33a87")
+	)
+	(pad "5" smd rect
+		(at 2.85 3.2)
+		(size 1.01 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "22fe4e71-d4d1-4ac5-b4e2-8cc3dc3e87dc")
+	)
+	(pad "6" smd rect
+		(at 0.95 3.2)
+		(size 1.01 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "90d9618a-f014-4b4c-9d78-fa9716e48315")
+	)
+	(pad "7" smd rect
+		(at -0.95 3.2)
+		(size 1.01 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "06d1d550-bf46-4ec5-8370-91d582781b08")
+	)
+	(pad "8" smd rect
+		(at -2.85 3.2)
+		(size 1.01 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "57d6d5ee-16c2-4143-806c-583ee2e392d2")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/nat/OneDrive/Dev2/KiCad/NwcPcbLibrary.pretty/Wurth_WE-PPTI-EPX6.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

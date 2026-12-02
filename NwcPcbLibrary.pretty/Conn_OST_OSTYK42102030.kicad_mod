@@ -1,0 +1,133 @@
+(footprint "Conn_OST_OSTYK42102030"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "On-Shore Technologies barrier strip screw terminal")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "54a8c109-e049-46db-b462-7fd79360696f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Conn_OST_OSTYK42102030"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "626c9e3d-6b0f-4646-8238-246f70e08416")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "830d8d86-dfaa-4db5-9421-cfc3f48449a9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e3b01f4-a6ec-439e-9bf4-112f2da7f440")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -8.8 -2.4)
+		(end 8.8 10.5)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "52b38c62-5248-4cab-b7f1-611f6470c5c4")
+	)
+	(fp_rect
+		(start -8.7 -2.3)
+		(end 8.7 10.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a0acec84-b8fc-44e7-b8ff-01b93dab463f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c02f782a-f802-4496-8534-c7763e44f014")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${NccId}"
+		(at 0 5.5 0)
+		(unlocked yes)
+		(layer "User.2")
+		(uuid "c1799fc2-104c-402a-af86-f0658d1cee0f")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -4.125 0)
+		(size 3.4 3.4)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "be7796e3-4b10-4c99-810b-71d2f81a09e6")
+	)
+	(pad "2" thru_hole circle
+		(at 4.125 0)
+		(size 3.4 3.4)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "95f02ba0-c6d2-48bc-a456-25907048e479")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/nat/OneDrive/Dev2/KiCad/NwcPcbLibrary.pretty/OSTYK42102030.stp"
+		(offset
+			(xyz -8.75 -4.01 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 90)
+		)
+	)
+)

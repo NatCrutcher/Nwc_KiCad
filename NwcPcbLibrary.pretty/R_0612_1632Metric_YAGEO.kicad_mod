@@ -1,0 +1,205 @@
+(footprint "R_0612_1632Metric_YAGEO"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Resistor SMD 0612 (1632 Metric)")
+	(tags "resistor")
+	(property "Reference" "REF**"
+		(at 0 -2.65 0)
+		(layer "F.SilkS")
+		(uuid "e8edebfb-4f10-4dbf-9a55-08af639f1928")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R_0612_1632Metric_YAGEO"
+		(at 0 2.65 0)
+		(layer "F.Fab")
+		(uuid "2e5a611d-8d46-4eb0-8d8d-23cc6a3250b2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cb58a9e6-081b-4cdf-8f15-65c37c00c994")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b6c035d3-9afa-4350-930f-e756b418fce8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.182983 -1.8)
+		(end 0.182983 -1.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e15b3487-1a04-4ee8-adb3-e4fcca8490fa")
+	)
+	(fp_line
+		(start -0.182983 1.8)
+		(end 0.182983 1.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3009fb16-4658-41ac-8186-09c5530eede9")
+	)
+	(fp_line
+		(start -1.6 -1.95)
+		(end 1.6 -1.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d5a02dfb-bc9a-48e6-91a6-eda96f6799c7")
+	)
+	(fp_line
+		(start -1.6 1.95)
+		(end -1.6 -1.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3e0476fa-869d-49a0-b432-6532d4f5fff8")
+	)
+	(fp_line
+		(start 1.6 -1.95)
+		(end 1.6 1.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4e0dbb7b-4703-4acb-8a8f-1d3fa5c9e85b")
+	)
+	(fp_line
+		(start 1.6 1.95)
+		(end -1.6 1.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ae7520be-cbf6-4a16-9cd0-a02da760332c")
+	)
+	(fp_line
+		(start -0.8 -1.6)
+		(end 0.8 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "12d0da90-7a08-4048-b06e-e1736d4db056")
+	)
+	(fp_line
+		(start -0.8 1.6)
+		(end -0.8 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f48a2f4a-2591-4c66-b59f-2796e38042df")
+	)
+	(fp_line
+		(start 0.8 -1.6)
+		(end 0.8 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bf20a524-3578-474a-aef7-34d869c9f246")
+	)
+	(fp_line
+		(start 0.8 1.6)
+		(end -0.8 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "db876c14-d2e6-4980-897e-8b3ade339c23")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "1dd20a22-6409-4d36-8147-ad6ceefb22b1")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(fp_text user "${NccId}"
+		(at 0 0 90)
+		(unlocked yes)
+		(layer "User.2")
+		(uuid "288507af-4faf-453f-9e0b-abee3a0e95c9")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.9 0)
+		(size 1.2 3.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "9ae0e4a1-a1a0-40b1-bc64-926f70198a6e")
+	)
+	(pad "2" smd roundrect
+		(at 0.9 0)
+		(size 1.2 3.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "9221cc12-2f79-4002-b0c8-598f91ab3817")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/nat/OneDrive/Dev2/KiCad/NwcPcbLibrary.pretty/Yageo_0612.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

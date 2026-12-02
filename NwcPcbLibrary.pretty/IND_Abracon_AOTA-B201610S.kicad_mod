@@ -1,0 +1,158 @@
+(footprint "IND_Abracon_AOTA-B201610S"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Inductor, Abracon, AOTA-B201610S, 2.0x1.6x1.0mm, (https://abracon.com/datasheets/AOTA-B201610S.pdf)")
+	(tags "power shielded")
+	(property "Reference" "REF**"
+		(at 0 -1.625 0)
+		(layer "F.SilkS")
+		(uuid "88d6b81a-7103-4c77-9813-829709079379")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.11)
+				(bold yes)
+			)
+		)
+	)
+	(property "Value" "IND_Abracon_AOTA-B201610S"
+		(at 0 0.835 0)
+		(layer "F.Fab")
+		(uuid "238504b9-ccac-457a-bd96-301927cf88d0")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "afb52f59-6379-47ee-9cb4-b060177d85e1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1caf063b-6498-47fa-9dd6-e9ee206b3509")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "inductor/SMD"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b212488d-03ec-4ece-8dc1-953c6172f1c6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.11 -1.06)
+		(end 1.11 -1.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e193a164-5d20-450b-b566-a4367d47e3c3")
+	)
+	(fp_line
+		(start 1.11 1.06)
+		(end -1.11 1.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aba6c919-17d5-426b-aae2-ddbb699f2c66")
+	)
+	(fp_rect
+		(start -1.4 -1.05)
+		(end 1.4 1.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "df50063f-6203-4894-9ca9-b94d628f46c4")
+	)
+	(fp_rect
+		(start -1 -0.8)
+		(end 1 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "702a7795-67a3-4515-be97-a5180081f368")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.45 0)
+		(layer "F.Fab")
+		(uuid "2e64a3af-5feb-4633-af93-6bb2bf63a362")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_text user "${NccId}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "User.2")
+		(uuid "bb298a05-bb1f-4549-aa95-cd3ac9b66a37")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.75 0)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "f2320ef5-b192-405d-8811-579fec682917")
+	)
+	(pad "2" smd roundrect
+		(at 0.75 0)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "7e6c47ce-5b6b-49e5-a8f9-1b3bdfe189ee")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Abracon_AOTA-B201610S.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

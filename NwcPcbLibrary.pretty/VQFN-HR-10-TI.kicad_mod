@@ -1,0 +1,279 @@
+(footprint "VQFN-HR-10-TI"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TI specialty VQFN RPW0100A")
+	(property "Reference" "REF**"
+		(at 0 -1.7 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "69a3cef2-dc5a-40ec-b368-a4bfcd7da5fe")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.11)
+			)
+		)
+	)
+	(property "Value" "VQFN-HR-10-TI"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d40f06b3-b4e7-40c4-82bc-d212e3f10719")
+		(effects
+			(font
+				(size 0.25 0.25)
+				(thickness 0.05)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e0eec2d-e23e-440f-85b8-a9ea7a4a792e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3848591f-67f6-40c6-9f7d-67c004a0db28")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.25 -1.25)
+		(end 1.25 1.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a5927c3b-aaa3-4574-a110-2321604b7ff0")
+	)
+	(fp_rect
+		(start -1.05 -1.05)
+		(end 1.05 1.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "76532304-4b8b-4520-b123-8966d4a0f0aa")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3e28aa6a-8c5e-4d0b-9350-a6518bc5e33e")
+		(effects
+			(font
+				(size 0.25 0.25)
+				(thickness 0.05)
+			)
+		)
+	)
+	(fp_text user "${NccId}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "User.2")
+		(uuid "bd6069d7-457f-4b3a-8f94-01461023d3a0")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at -0.9 -0.7)
+		(size 0.3 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 90)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.3 -0.1) (xy -0.296194 -0.119134) (xy -0.285355 -0.135355) (xy -0.269134 -0.146194) (xy -0.25 -0.15)
+					(xy 0.25 -0.15) (xy 0.269134 -0.146194) (xy 0.285355 -0.135355) (xy 0.296194 -0.119134) (xy 0.3 -0.1)
+					(xy 0.3 0.1) (xy 0.296194 0.119134) (xy 0.285355 0.135355) (xy 0.269134 0.146194) (xy 0.25 0.15)
+					(xy -0.25 0.15) (xy -0.269134 0.146194) (xy -0.285355 0.135355) (xy -0.296194 0.119134) (xy -0.3 0.1)
+				)
+				(width 0)
+				(fill yes)
+			)
+			(gr_poly
+				(pts
+					(xy 0.25 -0.45) (xy 0.1 -0.45) (xy 0.1 0.1) (xy 0.25 0.1)
+				)
+				(width 0.1)
+				(fill yes)
+			)
+		)
+		(uuid "9bfcf8cf-e6d7-4182-97bd-409e6d5ad110")
+	)
+	(pad "2" smd roundrect
+		(at -0.9 -0.225)
+		(size 0.6 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "5f864936-ec08-4f51-b681-cc6ddddedb3d")
+	)
+	(pad "3" smd roundrect
+		(at -0.9 0.225)
+		(size 0.6 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "ea6d1bb7-1882-4466-8862-7113981a5173")
+	)
+	(pad "4" smd custom
+		(at -0.9 0.7)
+		(size 0.3 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 90)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.3 -0.1) (xy -0.296194 -0.119134) (xy -0.285355 -0.135355) (xy -0.269134 -0.146194) (xy -0.25 -0.15)
+					(xy 0.25 -0.15) (xy 0.269134 -0.146194) (xy 0.285355 -0.135355) (xy 0.296194 -0.119134) (xy 0.3 -0.1)
+					(xy 0.3 0.1) (xy 0.296194 0.119134) (xy 0.285355 0.135355) (xy 0.269134 0.146194) (xy 0.25 0.15)
+					(xy -0.25 0.15) (xy -0.269134 0.146194) (xy -0.285355 0.135355) (xy -0.296194 0.119134) (xy -0.3 0.1)
+				)
+				(width 0)
+				(fill yes)
+			)
+			(gr_poly
+				(pts
+					(xy 0.25 0.45) (xy 0.1 0.45) (xy 0.1 -0.1) (xy 0.25 -0.1)
+				)
+				(width 0.1)
+				(fill yes)
+			)
+		)
+		(uuid "b29dd107-5fcb-44c2-95d4-44f5fdc50841")
+	)
+	(pad "5" smd roundrect
+		(at -0.25 0)
+		(size 0.3 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1666666667)
+		(uuid "b3899718-0c88-44ca-bcf5-3dfc7855dc05")
+	)
+	(pad "6" smd roundrect
+		(at 0.25 0)
+		(size 0.3 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1666666667)
+		(uuid "9fe8f1dc-0038-49b5-b494-bdc3bbe43ef7")
+	)
+	(pad "7" smd custom
+		(at 0.9 0.7)
+		(size 0.3 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 90)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.3 -0.1) (xy -0.296194 -0.119134) (xy -0.285355 -0.135355) (xy -0.269134 -0.146194) (xy -0.25 -0.15)
+					(xy 0.25 -0.15) (xy 0.269134 -0.146194) (xy 0.285355 -0.135355) (xy 0.296194 -0.119134) (xy 0.3 -0.1)
+					(xy 0.3 0.1) (xy 0.296194 0.119134) (xy 0.285355 0.135355) (xy 0.269134 0.146194) (xy 0.25 0.15)
+					(xy -0.25 0.15) (xy -0.269134 0.146194) (xy -0.285355 0.135355) (xy -0.296194 0.119134) (xy -0.3 0.1)
+				)
+				(width 0)
+				(fill yes)
+			)
+			(gr_poly
+				(pts
+					(xy -0.25 0.45) (xy -0.1 0.45) (xy -0.1 -0.1) (xy -0.25 -0.1)
+				)
+				(width 0.1)
+				(fill yes)
+			)
+		)
+		(uuid "8e361c2a-6ed0-4f00-b254-7e46a9ae1d3d")
+	)
+	(pad "8" smd roundrect
+		(at 0.9 0.225)
+		(size 0.6 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "c141c3a8-275c-47b8-a539-8f3d2e4d5eab")
+	)
+	(pad "9" smd roundrect
+		(at 0.9 -0.225)
+		(size 0.6 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "7ee45bec-f16a-47c7-ac97-50bc08b161eb")
+	)
+	(pad "10" smd custom
+		(at 0.9 -0.7)
+		(size 0.3 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 90)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.3 -0.1) (xy -0.296194 -0.119134) (xy -0.285355 -0.135355) (xy -0.269134 -0.146194) (xy -0.25 -0.15)
+					(xy 0.25 -0.15) (xy 0.269134 -0.146194) (xy 0.285355 -0.135355) (xy 0.296194 -0.119134) (xy 0.3 -0.1)
+					(xy 0.3 0.1) (xy 0.296194 0.119134) (xy 0.285355 0.135355) (xy 0.269134 0.146194) (xy 0.25 0.15)
+					(xy -0.25 0.15) (xy -0.269134 0.146194) (xy -0.285355 0.135355) (xy -0.296194 0.119134) (xy -0.3 0.1)
+				)
+				(width 0)
+				(fill yes)
+			)
+			(gr_poly
+				(pts
+					(xy -0.25 -0.45) (xy -0.1 -0.45) (xy -0.1 0.1) (xy -0.25 0.1)
+				)
+				(width 0.1)
+				(fill yes)
+			)
+		)
+		(uuid "9c34c40b-f9c2-4512-8525-4448c937c985")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/nat/OneDrive/Dev2/KiCad/NwcPcbLibrary.pretty/TPS259474LRPWR.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

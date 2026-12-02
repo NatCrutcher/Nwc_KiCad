@@ -6,24 +6,24 @@
 	(descr "Keystone SMT Micro Mini Test Point 5015, http://www.keyelco.com/product-pdf.cfm?p=1353")
 	(tags "Test Point")
 	(property "Reference" "REF**"
-		(at 0 -2.25 0)
+		(at 0 -1.4 0)
 		(layer "F.SilkS")
-		(uuid "777054fc-233d-4005-9061-33e4e835280d")
+		(uuid "aa6e64ce-0183-4031-9558-298238d0db5e")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.7 0.7)
+				(thickness 0.12)
 			)
 		)
 	)
 	(property "Value" "TestPoint_Keystone_5015_Micro2"
 		(at 0 2.25 0)
 		(layer "F.Fab")
-		(uuid "7bfa8c51-3898-409e-96c3-13766479e24f")
+		(uuid "fece7be4-c29f-495f-ab98-9759d7b2c047")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.33 0.33)
+				(thickness 0.05)
 			)
 		)
 	)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b63179af-7d70-4066-9d44-12b5e189997d")
+		(uuid "1458abc5-de3b-4f8d-a32d-ade6ddbac97c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6e315093-0d92-4602-bd90-eda69c93bef4")
+		(uuid "2511bc86-ca55-4d05-8653-b1d921e164ea")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -55,16 +55,25 @@
 	)
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
-	(fp_rect
-		(start -1.75 -1)
-		(end 1.75 1)
+	(fp_line
+		(start -1.75 -0.7)
+		(end -1.75 0.7)
 		(stroke
 			(width 0.12)
 			(type default)
 		)
-		(fill no)
 		(layer "F.SilkS")
-		(uuid "0875bab1-2e5f-4a32-b05c-e88e00fe3613")
+		(uuid "95fefb67-2c89-443e-8823-ba49fcb5702a")
+	)
+	(fp_line
+		(start 1.75 0.7)
+		(end 1.75 -0.7)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "db000f2d-19e5-4bbb-ad93-f43996904575")
 	)
 	(fp_line
 		(start -1.75 1)
@@ -74,7 +83,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "95db7617-a7f1-4145-8ceb-46a8d6c47851")
+		(uuid "fb3fea4c-a163-4636-bfe8-48adacb1a208")
 	)
 	(fp_line
 		(start -1.75 1)
@@ -84,7 +93,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "49bc9cbe-0256-4134-a775-96e1c7e79dee")
+		(uuid "2dabac11-f4f8-420c-a8f1-5a61e6423df7")
 	)
 	(fp_line
 		(start 1.75 -1)
@@ -94,7 +103,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "777781dc-f9b1-4288-be07-c23b6e213de5")
+		(uuid "216d5b00-f917-4f6d-92fc-9c93d0fb608d")
 	)
 	(fp_line
 		(start 1.75 1)
@@ -104,7 +113,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "47888de0-f033-4579-b065-f49ce40c066d")
+		(uuid "a2f243e6-0a31-460b-8403-57d87df70f14")
 	)
 	(fp_rect
 		(start -1.35 -0.5)
@@ -115,12 +124,26 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "89dc2fb9-b1b0-4b0b-ac53-432e4b640f6c")
+		(uuid "27ca8e0f-b9ea-4949-92a4-2fe3959ed187")
+	)
+	(fp_text user "${SHORT_NET_NAME(1)}"
+		(at 0 1.9 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "132a3cb5-c863-4e7a-b9fe-8f9741e14127")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+				(bold yes)
+			)
+			(justify bottom)
+		)
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "27b5e1d7-7feb-4bf7-8778-fa683f274788")
+		(uuid "ba6de3fe-6306-4264-a4fc-98920a757cf9")
 		(effects
 			(font
 				(size 0.6 0.6)
@@ -132,7 +155,7 @@
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "User.2")
-		(uuid "2e613811-4177-44b9-a027-7d36b5fe55c2")
+		(uuid "a94d17d3-2cd6-4511-bd42-d5ef4e72a0f0")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -145,7 +168,7 @@
 		(size 3 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.08333333333)
-		(uuid "848e8778-406e-4522-a0b4-ffc447bc69b9")
+		(uuid "63a9bdf8-2d1e-4d2b-afd3-b293129288d3")
 	)
 	(embedded_fonts no)
 	(model "C:/Users/nat/OneDrive/Dev2/KiCad/NwcPcbLibrary.pretty/Keystone 5015.step"
